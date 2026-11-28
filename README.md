@@ -141,7 +141,7 @@
 - Prepare the content calendar.
 - Analyze performance and recommend optimization actions.
 
-### 6. Mohamed Ansary — Presentation & Reporting Specialist
+### 6. Shahd Gamal — Presentation & Reporting Specialist
 - Organize project documentation and supporting materials.
 - Prepare the final presentation.
 - Collect contributions and results from team members.
