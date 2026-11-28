@@ -158,14 +158,15 @@
 
 | Phase | Main Activities | Expected Output | Lead |
 | :--- | :--- | :--- | :--- |
-| **01 — Discovery** | Review the page, business activity, and current communication | Initial page audit | Mahmoud + Ahmed Amr |
-| **02 — Market Research** | Research audience, competitors, and market opportunities | Research summary, Buyer Persona, SWOT | Ahmed Amr |
-| **03 — Strategy** | Define objectives, positioning, content pillars, and channels | Digital marketing strategy | Mahmoud + Ahmed Khaled |
-| **04 — Content Planning** | Prepare topics, captions, copy scripts, and publishing schedule | Content calendar and copy | Ahmed Khaled |
-| **05 — Creative Production** | Develop visual direction and social media designs | Design samples and creative assets | Basem Nour |
-| **06 — Campaign Planning** | Recommend organic and paid activities and measurement approach | Campaign plan and KPI framework | Amr Yasser |
-| **07 — Documentation** | Collect files, summarize work, and prepare the presentation | Final report and presentation | Mohamed Ansary |
-| **08 — Review & Handover** | Review quality, verify information, and finalize deliverables | Final project package | All members |
+| **01 — Discovery** | Review the page, business activity, and current communication | Initial page audit | All of us |
+| **02 — Market Research** | Research audience, competitors, and market opportunities | Research summary, Buyer Persona, SWOT |Merna +shahd+ Reem |
+| **03 — Strategy** | Define objectives, positioning, content pillars, and channels | Digital marketing strategy | Reem + Merna+ Abdulla |
+| **04 — Content Planning** | Prepare topics, captions, copy scripts, and publishing schedule | Content calendar and copy | Abdelrahman+Reem |
+| **05 — Creative Production** | Develop visual direction and social media designs | Design samples and creative assets | Abdelrahman +Rawan+Merna+Shahd |
+| **06 — Campaign Planning** | Recommend organic and paid activities and measurement approach | Campaign plan and KPI framework | Abdulla + Reem  |
+| **07 — Website Design** | Design  and management of the website and SEO and content  | SEO and Content | Abdulla  |
+| **08 — Documentation** | Collect files, summarize work, and prepare the presentation | Final report and presentation | Shahd+Abdelrahman |
+| **09 — Review & Handover** | Review quality, verify information, and finalize deliverables | Final project package | All members |
 
 ### 📚 Suggested Content Pillars
 1. **Product Education:** Product features, specifications, and intended use.
@@ -205,16 +206,15 @@
 
 ## ✍️ Content & Communication Guidelines
 
-*Because Care First operates in the medical equipment category, accuracy and trust are essential.*
+*Because Badeel is a trust-based marketplace for used tools, accuracy and trust are essential.*
 
-- Verify product specifications and claims before publishing.
-- Use clear Arabic wording that customers can understand.
-- Avoid unsupported treatment, prevention, or guaranteed-result claims.
-- Do not provide individual diagnosis or medical advice through marketing content.
-- Refer medical-use questions to an appropriately qualified healthcare professional.
-- Use clear product images and disclose relevant product details.
+- Verify tool details, condition and prices before publishing.
+- Use clear Arabic wording that students can understand.
+- Avoid unsupported claims such as guaranteed savings, guaranteed tool quality or risk-free deals.
+- Do not promise results or outcomes of using a tool, such as grades or academic success.
+- State rental, deposit, delivery and return terms clearly before any transaction.
+- Use real, clear tool images and disclose relevant condition details, including hygiene and sterilization for medical tools.
 - Keep captions, designs, and calls to action consistent with the brand.
-
 ---
 
 ## 📦 Project Deliverables
@@ -237,7 +237,7 @@ The final project package is expected to include:
 ## 📁 Project Files Structure
 
 ```text
-CARE-FIRST/
+Badeel/
 │
 ├── README.md
 │
@@ -280,13 +280,13 @@ CARE-FIRST/
     └── Presentation
 ```
 
-🔗 Shared project folder: [https://drive.google.com/drive/folders/14y5obAfYfKHdbKyVS4NRivdaN7psPjpm?usp=drive_link]
+🔗 Shared project folder: [https://drive.google.com/drive/folders/1TFEqCgTvhlPuVolsODv2p4SQ2TnNh4MJ?usp=sharing]
 
 🔗 Presentation link: [Add presentation link]
 
 
 ## 🎓 Instructor
-Tamer El Mogazy
+Anan Mostafa
 
 Project developed as part of the Digital Marketing training program.
 
@@ -315,7 +315,7 @@ The final file has been uploaded to the correct folder.
 
 The Team Leader has been informed of completion.
 
-CARE FIRST
+Badeel
 Care Begins with the Right Information.
 
-Prepared by the Care First Digital Marketing Team
+Prepared by the Badeel Digital Marketing Team
