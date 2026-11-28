@@ -1,13 +1,13 @@
 # Badeel 
 ### Digital Marketing Project
 
-**Academic Rent Tool | Brand Communication | Digital Growth**
+**Academic Rent Tools | Brand Communication | Digital Growth**
 
 [![Project](https://img.shields.io/badge/Project-Digital%20Marketing-0D9488?style=for-the-badge)](https://github.com)
 [![Status](https://img.shields.io/badge/Status-In%20Progress-F59E0B?style=for-the-badge)](https://github.com)
 [![Team](https://img.shields.io/badge/Team-6%20Members-2563EB?style=for-the-badge)](https://github.com)
 
-> *Making access to home medical equipment clearer, easier, and more trustworthy.*
+> *Rent. Sell. Buy. Study easy*
 
 ---
 
@@ -33,27 +33,23 @@
 
 | Item | Details |
 | :--- | :--- |
-| **Project Name** | Care First |
+| **Project Name** | Badeel |
 | **Project Type** | Digital Marketing & Social Media Development |
-| **Business Category** | Home Medical Equipment |
+| **Business Category** | Academic Rent Tools |
 | **Main Platform** | Instagram |
-| **Instagram Handle** | [@care_first.eg](https://www.instagram.com/care_first.eg/) |
-| **Facebook** | [Care First](https://www.facebook.com/carefirst.eg) |
+| **Instagram Handle** | [@Badeel_eg](https://www.instagram.com/badeel_eg/) |
+| **Facebook** | [Badeel](https://www.facebook.com/profile.php?id=61597193483433) |
 | **Team Size** | 6 Members |
-| **Instructor** | Tamer El Mogazy |
+| **Instructor** | Anan Mostafa |
 | **Project Status** | In Progress |
 
-> **Project focus:** Develop a practical digital marketing plan for Care First, strengthen its online presence, communicate product value clearly, and support measurable audience engagement and business growth.
+> **Project focus:** Develop a practical digital marketing plan for Badeel, strengthen its online presence, communicate product value clearly, and support measurable audience engagement and business growth.
 
 ---
 
 ## 💡 Project Idea
 
-**Care First** is a social media business page focused on medical equipment for home use. The page presents products intended to support people and families who need medical devices in a home-care setting.
-
-Our project will review the page's current digital presence and build a structured marketing approach around its products, audience, content, and communication.
-
-The aim is not simply to publish more posts. It is to make the page more informative, credible, consistent, and customer-focused.
+**Badeel** is a website for university students and graduates in Egypt to rent, buy and sell used academic tools at lower prices than new. Its purpose is to cut students' costs and give unused tools a second life, with verified accounts for trust and safety.
 
 ### 💎 Our Value Direction
 - **Clarity:** Explain what each product is and what it is designed for.
@@ -67,7 +63,7 @@ The aim is not simply to publish more posts. It is to make the page more informa
 ## 🚀 Project Objectives
 
 1. Assess the current social media presence and identify improvement opportunities.
-2. Understand the target audience and its needs when considering home medical equipment.
+2. Understand the target audience and its needs when considering Academic Rent Tools.
 3. Review competitors and relevant market communication.
 4. Establish clear content pillars and a practical publishing plan.
 5. Improve the quality and consistency of the page's visual identity.
@@ -76,23 +72,23 @@ The aim is not simply to publish more posts. It is to make the page more informa
 
 ---
 
-## 👥 Target Audience
+# 👥 Target Audience
 
-*The following audience groups are **initial hypotheses** to validate through research, not confirmed customer data.*
+*The following audience groups are initial hypotheses to validate through research, not confirmed customer data.*
 
 | Audience Segment | Potential Need | Communication Approach |
 | :--- | :--- | :--- |
-| **Families and caregivers** | Finding suitable equipment for home-care needs | Clear, practical product information |
-| **Adults caring for parents** | Understanding product features and usage requirements | Simple explanations and helpful FAQs |
-| **People comparing medical devices** | Comparing specifications, features, and availability | Accurate product details and transparent responses |
-| **Home-care professionals** | Accessing relevant product information | Organized specifications and professional communication |
+| Renters (first and second-year students, graduation projects) | Finding a suitable tool for one term or one project at a lower cost than buying | Clear, practical rental prices and duration |
+| Buyers (students) | Understanding the condition and price of used tools before buying | Simple explanations and helpful FAQs |
+| Sellers and lessors (advanced students and graduates) | Listing unused tools safely to earn extra income | Organized listing steps and transparent terms |
+| Delivery users (students living far from campus) | Receiving tools safely without meeting in person | Accurate delivery details and transparent responses |
 
 ### 🔍 Research Questions
-- Which products generate the most enquiries?
-- What questions do customers ask before purchasing?
+- Which tools generate the most enquiries?
+- What questions do students ask before renting or buying?
 - Which audience segments interact most with the page?
-- What information is missing from the current profile and product posts?
-- Which competitors communicate product information effectively?
+- What information is missing from the current profile and posts?
+- Which competitors communicate tool information effectively?
 
 ---
 
@@ -100,50 +96,49 @@ The aim is not simply to publish more posts. It is to make the page more informa
 
 | # | Member | Project Role |
 | :---: | :--- | :--- |
-| 1 | **Mahmoud Gamal** | Team Leader & Project Manager |
-| 2 | **Ahmed Amr** | Market Research Specialist |
-| 3 | **Ahmed Khaled** | Content Strategist |
-| 4 | **Basem Nour** | Creative Designer |
-| 5 | **Amr Yasser** | Digital Marketing Specialist |
-| 6 | **Mohamed Ansary** | Presentation & Reporting Specialist |
+| 1 | **Abdelrahman Mohammed** | Team Leader & Project Manager |
+| 2 | **Reem Ali** | Market Research Specialist |
+| 3 | **Rawan Mahdy** | Content Strategist |
+| 4 | **Abdulla Adel** | Website Designer |
+| 5 | **Merna Reda** | Digital Marketing Specialist |
+| 6 | **Shahd Gamal** | Presentation & Reporting Specialist |
 
 ---
 
 ## 🧩 Roles & Responsibilities
 
-### 1. Mahmoud Gamal — Team Leader & Project Manager
+### 1.Abdelrahman Mohammed — Team Leader & Project Manager
 - Lead the team and coordinate the overall project.
 - Distribute tasks and clarify priorities.
 - Set milestones and follow up on deadlines.
 - Review deliverables and maintain alignment with project objectives.
 - Coordinate communication and resolve workflow blockers.
 
-### 2. Ahmed Amr — Market Research Specialist
-- Research the home medical equipment market.
+### 2. Reem Ali — Market Research Specialist
+- Research the Academic Rent Tools market.
 - Identify and analyze relevant competitors.
 - Study audience needs, questions, and buying considerations.
 - Develop audience segments and Buyer Personas.
 - Prepare a SWOT analysis based on available evidence.
 
-### 3. Ahmed Khaled — Content Strategist
-- Develop the content strategy and content pillars.
-- Prepare the content calendar.
+### 3. Rawan Mahdy — Content Strategist
 - Write captions, post copy, and video scripts.
 - Recommend educational, promotional, and engagement content.
 - Ensure that content is clear, consistent, and audience-focused.
 
-### 4. Basem Nour — Creative Designer
+### 4. Abdulla Adel — Website Designer
 - Develop visual directions for the page.
-- Design social media posts, stories, and campaign creatives.
+- Design Website .
 - Apply consistent colors, typography, and layouts.
 - Work with the Content Strategist to translate ideas into visuals.
 - Prepare export-ready design files.
 
-### 5. Amr Yasser — Digital Marketing Specialist
+### 5. Merna Reda — Digital Marketing Specialist
 - Recommend digital marketing channels and campaign objectives.
 - Plan social media growth and advertising activities.
 - Suggest audience targeting and campaign structure.
-- Monitor campaign results when campaign data is available.
+-Develop the content strategy and content pillars.
+- Prepare the content calendar.
 - Analyze performance and recommend optimization actions.
 
 ### 6. Mohamed Ansary — Presentation & Reporting Specialist
