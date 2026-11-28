@@ -1,7 +1,7 @@
-# 🩺 CARE FIRST
+# Badeel 
 ### Digital Marketing Project
 
-**Home Medical Equipment | Brand Communication | Digital Growth**
+**Academic Rent Tool | Brand Communication | Digital Growth**
 
 [![Project](https://img.shields.io/badge/Project-Digital%20Marketing-0D9488?style=for-the-badge)](https://github.com)
 [![Status](https://img.shields.io/badge/Status-In%20Progress-F59E0B?style=for-the-badge)](https://github.com)
