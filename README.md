@@ -41,7 +41,7 @@
 | **Facebook** | [Badeel](https://www.facebook.com/profile.php?id=61597193483433) |
 | **Team Size** | 6 Members |
 | **Instructor** | Anan Mostafa |
-| **Project Status** | In Progress |
+| **Project Status** | Complete |
 
 > **Project focus:** Develop a practical digital marketing plan for Badeel, strengthen its online presence, communicate product value clearly, and support measurable audience engagement and business growth.
 
