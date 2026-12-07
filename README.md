@@ -282,7 +282,7 @@ Badeel/
 
 🔗 Shared project folder: [https://drive.google.com/drive/folders/1TFEqCgTvhlPuVolsODv2p4SQ2TnNh4MJ?usp=sharing]
 
-🔗 Presentation link: [Add presentation link]
+🔗 Presentation link: [https://docs.google.com/presentation/d/1vUVVhCtNTwHEJ8zgpbFZTKyCm0DYUivJ/edit?usp=drive_link&ouid=116415551615665173352&rtpof=true&sd=true]
 
 
 ## 🎓 Instructor
